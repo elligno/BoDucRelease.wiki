@@ -1,1 +1,1 @@
-Welcome to the BoDucRelease wiki!
+**Boduc****Report****Creator** is GUI application (transport company) that is aimed to help (facilitate) dispatcher daily work in its every day task. These tasks are repetitive and want to automate (the steps need to perform) the process of creating report (delivery report), thus leading to less paper work, errors prone and result in saving time and money. The application is split in two separate modules: read/parser and report builder. Qt Framework is used for the implementation of the GUI features. 
