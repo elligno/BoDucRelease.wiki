@@ -12,4 +12,4 @@ Basic requirements of the application:
 8. It shall be possible to visualize selection (separate window); 
 9. It shall be possible read from a config file unit and capacity, read at loading phase; 
 10. It shall be possible to visualize command by date (given or range); 
-11. Different type of report shall be supported
+11. Different type of report shall be supported;
