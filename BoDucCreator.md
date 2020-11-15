@@ -1,5 +1,7 @@
 **# ## Requirements**
 
+Basic requirements of the application:
+
 1. Read/parse command from csv file (one at a time or multiple files select); 
 2. Create a report of all command in a text format; 
 3. Visualize command in a bottom panel (sorted by date with default from recent to older); 
